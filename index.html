@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Theme switch -->
+    <img id="main logo" src="assets/images/logo-2.svg" alt="logo">
+    <button id="theme-switch-button" type="button"><img id="switch-logo" src="assets/images/icon-sun.svg" alt="icon sun"></button>
+  </header>
+  <!-- If you plan to use the JSON file to populate the data dynamically, you can delete the content below -->
+  <main>
+    <!-- Filter -->
+    <div id="head-container">
+      <h1>Extensions List</h1>
+      <div id="filter-container">
+        <button class="filter-button">All</button>
+        <button class="filter-button">Active</button>
+        <button class="filter-button">Inactive</button>
+      </div>
+    </div>
+    <!-- Extensions -->
+    <section id="extensions-container">
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-devlens.svg" alt="icon component">
+          <h2>DevLens</h2>
+          <p>Quickly inspect page layouts and visualize element boundaries.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-style-spy.svg" alt="icon component">
+          <h2>StyleSpy</h2>
+          <p>Instantly analyze and copy CSS from any webpage element.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-speed-boost.svg" alt="icon component">
+          <h2>SpeedBoost</h2>
+          <p>Optimizes browser resource usage to accelerate page loading.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-json-wizard.svg" alt="icon component">
+          <h2>JSONWizard</h2>
+          <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-tab-master-pro.svg" alt="icon component">
+          <h2>TabMaster Pro</h2>
+          <p>Organizes browser tabs into groups and sessions.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-viewport-buddy.svg" alt="icon component">
+          <h2>ViewportBuddy</h2>
+          <p>Simulates various screen resolutions directly within the browser.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-markup-notes.svg" alt="icon component">
+          <h2>Markup Notes</h2>
+          <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-grid-guides.svg" alt="icon component">
+          <h2>GridGuides</h2>
+          <p>Overlay customizable grids and alignment guides on any webpage.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-palette-picker.svg" alt="icon component">
+          <h2>Palette Picker</h2>
+          <p>Instantly extracts color palettes from any webpage.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-link-checker.svg" alt="icon component">
+          <h2>LinkChecker</h2>
+          <p>Scans and highlights broken links on any page.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-dom-snapshot.svg" alt="icon component">
+          <h2>DOM Snapshot</h2>
+          <p>Capture and export DOM structures quickly.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="component-container">
+        <div class="component-description">
+          <img class="icon-component" src="assets/images/logo-console-plus.svg" alt="icon component">
+          <h2>ConsolePlus</h2>
+          <p>Enhanced developer console with advanced filtering and logging.</p>
+        </div>
+        <div class="buttons">
+          <button class="remove-button">Remove</button>
+          <label class="switch-button">
+            <input type="checkbox" unchecked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
